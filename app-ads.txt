@@ -1,0 +1,6 @@
+# Replace pub-0000000000000000 with your real Publisher ID from AdMob:
+# AdMob Dashboard -> Settings -> Account information -> Publisher ID
+# Upload this file to the ROOT of the same website hosting your Privacy Policy:
+# e.g. https://yourusername.github.io/app-ads.txt
+
+google.com, pub-1147962275942061, DIRECT, f08c47fec0942fa0
